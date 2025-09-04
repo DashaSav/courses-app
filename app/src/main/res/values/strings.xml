@@ -1,3 +1,10 @@
 <resources>
     <string name="app_name">CoursesApp</string>
+    <string name="login_btn">Войти</string>
+    <string name="vk_transition">vk transition</string>
+    <string name="odnoklasniki_transition">odnoklasniki transition</string>
+    <string name="email">Email</string>
+    <string name="loginTV">Вход</string>
+    <string name="passwordTV">Пароль</string>
+    <string name="courseItemRating">4.9</string>
 </resources>
